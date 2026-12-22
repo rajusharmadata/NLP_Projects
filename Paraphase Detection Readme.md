@@ -33,11 +33,12 @@ This project demonstrates practical NLP skills useful in real-world AI applicati
 ## 📂 Project Structure
 ```
 
-project/
-│── notebook.ipynb          # Main Jupyter notebook
-│── similarity.py            # Clean Python script (optional)
-│── README.md                # Project documentation
-│── requirements.txt         # Dependencies
+NLP_Projects/
+│── Paraphrase Detection.ipynb   # This project's notebook
+│── NLP_01.ipynb                 # Text preprocessing notebook
+│── Paraphase Detection Readme.md
+│── README.md                    # Repository index
+│── requirements.txt             # Dependencies
 
 ````
 

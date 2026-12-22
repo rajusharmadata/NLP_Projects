@@ -1,0 +1,6 @@
+# Notebook dependencies (from the imports used in the notebooks)
+jupyter
+nltk
+pandas
+sentence-transformers
+torch
