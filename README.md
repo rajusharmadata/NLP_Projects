@@ -20,7 +20,7 @@ jupyter notebook
 
 Notes:
 
-- `NLP_01.ipynb` uses NLTK data (for example `punkt` / `stopwords`); if a lookup error appears, run the `nltk.download(...)` lines in the notebook first.
+- `NLP_01.ipynb` uses NLTK data (for example `punkt`, `punkt_tab` (nltk >= 3.8.2) / `stopwords`); if a lookup error appears, run the `nltk.download(...)` lines in the notebook first.
 - `Paraphrase Detection.ipynb` downloads a pretrained Sentence Transformers model the first time it runs, so it needs internet access and some disk space. `torch` is a large install.
 
 ## Author
